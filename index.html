@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#4d846d">
+  <title>Chiikawa 时光屋</title>
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<main id="app" class="sunny">
+  <div class="shade"></div><div id="weatherFx"></div>
+  <section class="clock">
+    <div id="greeting" class="eyebrow">今天也要元气满满</div>
+    <div class="time"><span id="hm">00:00</span><small id="seconds">00</small></div>
+    <div id="date" class="date"></div><div id="lunarNow" class="lunar-now"></div><div id="event" class="event"></div>
+    <section class="glass care"><div class="care-head"><b>今日穿衣 · 佛山</b><span id="weatherBrief">天气加载中</span></div><p id="outfit"></p><p id="wish"></p></section>
+  </section>
+  <section class="glass calendar">
+    <header><button id="prev">‹</button><b id="monthTitle"></b><button id="next">›</button><button id="today">今天</button></header>
+    <div class="week"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+    <div id="days" class="days"></div>
+  </section>
+  <section class="glass almanac" id="almanac"></section>
+  <section class="glass forecast"><header><b>佛山 · 未来5天天气</b><span id="weatherStatus">实时预报</span></header><div id="forecast" class="forecast-grid"><p>天气加载中…</p></div></section>
+  <footer><span id="mode">白天模式</span><span>每日壁纸 / 节日节气 / 动态天气</span></footer>
+</main>
+<script src="app.js?v=1"></script>
+</body>
+</html>
