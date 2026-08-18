@@ -7,7 +7,8 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#4d846d">
   <title>Chiikawa 时光屋</title>
-  <link rel="stylesheet" href="style.css?v=1">
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="fix.css?v=2">
 </head>
 <body>
 <main id="app" class="sunny">
@@ -22,11 +23,12 @@
     <header><button id="prev">‹</button><b id="monthTitle"></b><button id="next">›</button><button id="today">今天</button></header>
     <div class="week"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
     <div id="days" class="days"></div>
+    <div class="calendar-legend"><span><i class="rest">休</i>法定假期</span><span><i class="work">班</i>调休上班</span><span><i class="free">免费</i>高速免费</span></div>
   </section>
   <section class="glass almanac" id="almanac"></section>
   <section class="glass forecast"><header><b>佛山 · 未来5天天气</b><span id="weatherStatus">实时预报</span></header><div id="forecast" class="forecast-grid"><p>天气加载中…</p></div></section>
   <footer><span id="mode">白天模式</span><span>每日壁纸 / 节日节气 / 动态天气</span></footer>
 </main>
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
